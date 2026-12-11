@@ -42,4 +42,21 @@ Cuenta por producto con envío gratis (envío que paga el negocio: $95; comisió
 
 Recomendación: no ofrecer envío gratis en todos los pedidos. Con el jabón Lucía pierde $9.30 por venta y la crema queda en 22.13%, debajo del 30% que ella pide. Solo el set de regalo cumple (35.76%), así que el envío gratis se limita al set.
 
-Qué cambié en el sitio: la franja "Envío gratis en todos los pedidos" ahora dice "Envío gratis en el set de regalo. Entregas en 3 a 5 días hábiles."
+Qué cambié en el sitio: la franja "Envío gratis en todos los pedidos" ahora dice "Envío gratis en el set de regalo. Entregas en 3 a 5 días hábiles."## Parte 2. Método de trabajo
+
+Durante el examen utilicé Claude como asistente en el chat para revisar el sitio y orientarme en las correcciones. No utilicé skills instaladas en un agente, por lo que describo los métodos que sí apliqué.
+
+### Método 1. Comparación del sitio con contexto.md
+
+- Qué hice: pedí ayuda para revisar el sitio y detectar información que no coincidía con los datos reales del negocio.
+- Qué corregí: actualicé el teléfono, el año de fundación, el precio del jabón y los textos de tiempos de envío. También eliminé afirmaciones no comprobadas sobre certificaciones y testimonios.
+- Un problema que no detecté inicialmente: la URL canónica (apunta a otro sitio) y los textos alternativos de las imágenes.
+
+### Método 2. Búsqueda y reemplazo en el código
+
+- Qué hice: abrí index.html en el Bloc de notas y cambié el código con buscar y reemplazar.
+- Qué comprobé después: revisé los cambios con git status y git log, y confirmé que los commits se subieron a GitHub.
+
+### Aprendizaje
+
+No basta con corregir los textos visibles de una página. También hay que revisar los enlaces, los elementos técnicos y que todo lo publicado coincida con los datos reales del negocio.
